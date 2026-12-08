@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>TrendRadar</title>
+  <rect width="48" height="48" rx="10" fill="#4834ae"/>
+  <path d="M24 24V8a16 16 0 0 1 12 5.4z" fill="#a990ff"/>
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#d8d0ff" stroke-width="3"/>
+  <path d="M15 24a9 9 0 0 0 9 9" fill="none" stroke="#ab9afb" stroke-width="3" stroke-linecap="round"/>
+  <path d="m24 24 12-12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="24" r="3" fill="#fff"/>
+</svg>
